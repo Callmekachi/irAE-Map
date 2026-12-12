@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use irAE-Map, please cite it as below."
+type: dataset
+title: "irAE-Map: a clinician-curated crosswalk of immune-related adverse events to CTCAE v6.0 and ICD-10-CM"
+version: "1.0.1"
+date-released: "2026-12-12"
+authors:
+  - family-names: "Ike-Okpe"
+    given-names: "Onyekachi Innocent"
+    orcid: "https://orcid.org/0000-0001-7234-7474"
+    affiliation: "Independent Researcher"
+license: CC-BY-4.0
+repository-code: "https://github.com/Callmekachi/irae-map"
+notes: "Public edition. MedDRA reaction terms (FAERS) are shared only with MedDRA subscribers. MedDRA® trademark is registered by ICH. DOI for 1.0.1 assigned at release."
+keywords:
+  - immune-related adverse events
+  - immune checkpoint inhibitors
+  - CTCAE
+  - ICD-10-CM
+  - crosswalk
+  - pharmacovigilance
+  - phenotyping

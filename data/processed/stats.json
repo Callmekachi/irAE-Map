@@ -1,0 +1,46 @@
+{
+ "version": "1.0.1",
+ "status": "released",
+ "built": "2026-12-12",
+ "n_categories": 36,
+ "n_categories_dropped": 0,
+ "categories_dropped": [],
+ "n_mappings": 521,
+ "n_icd_billable_codes": 1939,
+ "by_vocabulary": {
+  "ICD-10-CM FY2027": 384,
+  "CTCAE v6.0": 137
+ },
+ "by_vocabulary_role": {
+  "CTCAE v6.0": {
+   "companion": 0,
+   "lookalike": 14,
+   "primary": 59,
+   "supporting": 64
+  },
+  "ICD-10-CM FY2027": {
+   "companion": 2,
+   "lookalike": 208,
+   "primary": 142,
+   "supporting": 32
+  }
+ },
+ "by_confidence": {
+  "High": 521
+ },
+ "by_specificity": {
+  "High": 267,
+  "Moderate": 167,
+  "Low": 86,
+  "": 1
+ },
+ "n_ctcae_terms": 134,
+ "n_ctcae_terms_new_in_v6": 29,
+ "edition": "public",
+ "n_faers_terms": 0,
+ "n_terms_primary_in_multiple_categories": 4,
+ "n_problems": 0,
+ "n_accepted_suggestion": 520,
+ "n_author_set": 1,
+ "n_undecided_not_released": 132
+}

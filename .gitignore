@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.env
+*.token
+data/raw/icd10cm_2027/
+.DS_Store
+~$*.xlsx
+data/processed/preview/
+data/processed/coverage/
+report/*.pdf.tmp
+release/*.zip
+
+# Not redistributed (MedDRA licensing, MSSO ticket 208801): download with code/01_fetch.py
+data/raw/ctcae-v6.0.xlsx
+data/raw/ctcae-v6.pdf
+# Subscriber-only (FAERS / MedDRA reaction terms)
+data/raw/openfda_*.json
+code/faers_rules.py
+data/processed/coverage/
