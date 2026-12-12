@@ -11,7 +11,8 @@ authors:
     affiliation: "Independent Researcher"
 license: CC-BY-4.0
 repository-code: "https://github.com/Callmekachi/irae-map"
-notes: "Public edition. MedDRA reaction terms (FAERS) are shared only with MedDRA subscribers. MedDRA® trademark is registered by ICH. DOI for 1.0.1 assigned at release."
+doi: "10.5281/zenodo.25131584"
+notes: "Public edition. MedDRA reaction terms (FAERS) are shared only with MedDRA subscribers. MedDRA® trademark is registered by ICH. Codebook and mapping rationale: 10.5281/zenodo.25131540. Subscriber edition (restricted): 10.5281/zenodo.25131835."
 keywords:
   - immune-related adverse events
   - immune checkpoint inhibitors

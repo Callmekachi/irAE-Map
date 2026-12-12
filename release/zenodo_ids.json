@@ -1,14 +1,19 @@
 {
- "_note": "DOIs of version 1.0.0. A new version gets new DOIs; record them here with its version.",
- "version": "1.0.0",
+ "_note": "Version 1.0.1 DOIs (reserved 2026-12-12). Version 1.0.0: dataset 10.5281/zenodo.23351502, document 10.5281/zenodo.23351504; all-versions DOIs 10.5281/zenodo.23351501 and 10.5281/zenodo.23351503.",
+ "version": "1.0.1",
  "dataset": {
-  "id": 23351502,
-  "doi": "10.5281/zenodo.23351502",
-  "record_url": "https://zenodo.org/record/23351502"
+  "doi": "10.5281/zenodo.25131584",
+  "record_url": "https://zenodo.org/records/25131584",
+  "concept_doi": "10.5281/zenodo.23351501"
  },
  "document": {
-  "id": 23351504,
-  "doi": "10.5281/zenodo.23351504",
-  "record_url": "https://zenodo.org/record/23351504"
+  "doi": "10.5281/zenodo.25131540",
+  "record_url": "https://zenodo.org/records/25131540",
+  "concept_doi": "10.5281/zenodo.23351503"
+ },
+ "subscriber": {
+  "doi": "10.5281/zenodo.25131835",
+  "record_url": "https://zenodo.org/records/25131835",
+  "access": "restricted (MedDRA subscribers only)"
  }
 }

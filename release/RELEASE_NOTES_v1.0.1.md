@@ -17,7 +17,8 @@ v1.0.0 is superseded by this version.
 
 MedDRA® trademark is registered by ICH.
 
-Dataset DOI: (assigned at release)
-Codebook and rationale DOI: (assigned at release)
+Dataset DOI: https://doi.org/10.5281/zenodo.25131584
+Codebook and rationale DOI: https://doi.org/10.5281/zenodo.25131540
+Subscriber edition (restricted, MedDRA subscribers only): https://doi.org/10.5281/zenodo.25131835
 
 Read docs/LIMITATIONS.md before use. Built with AI assistance (Claude, Anthropic); mapping decisions by the author (data/curation/DECISION_LOG.md).

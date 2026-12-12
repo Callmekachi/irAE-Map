@@ -21,7 +21,7 @@ CTCAE v6.0 terms and FAERS reaction terms are MedDRA terms. MedDRA is maintained
 | FAERS search rules, candidate lists, full review workbook | No | Yes |
 | Who can get it | Anyone | Current MedDRA subscribers, confirmed in the MSSO Self-Service application before access is granted and re-confirmed periodically |
 
-To request the subscriber edition, use "Request access" on the restricted Zenodo record (link added at release) and give the name of the MedDRA-subscribing organization. Both editions use the same `map_id` values, so the files join directly.
+To request the subscriber edition, use "Request access" on the restricted Zenodo record, https://doi.org/10.5281/zenodo.25131835, and give the name of your MedDRA-subscribing organization. Both editions use the same `map_id` values, so the files join directly.
 
 MedDRA® trademark is registered by ICH.
 
@@ -77,6 +77,6 @@ Claude (Anthropic) wrote the code, the candidate search rules and the draft sugg
 
 ## Citation
 
-Ike-Okpe, O. I. (2026). irAE-Map v1.0.1: a clinician-curated crosswalk of immune-related adverse events to CTCAE v6.0 and ICD-10-CM FY2027 [Data set]. Zenodo. (DOI assigned at release)
+Ike-Okpe, O. I. (2026). irAE-Map v1.0.1: a clinician-curated crosswalk of immune-related adverse events to CTCAE v6.0 and ICD-10-CM FY2027 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25131584
 
-Codebook and mapping rationale: (DOI assigned at release). Machine-readable citation: `CITATION.cff`.
+Codebook and mapping rationale: https://doi.org/10.5281/zenodo.25131540. Subscriber edition (restricted): https://doi.org/10.5281/zenodo.25131835. All versions: dataset https://doi.org/10.5281/zenodo.23351501, codebook https://doi.org/10.5281/zenodo.23351503. Machine-readable citation: `CITATION.cff`.

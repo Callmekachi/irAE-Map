@@ -55,8 +55,10 @@ const ids = (() => { try { const j = JSON.parse(fs.readFileSync(path.join(ROOT, 
 // rows and no MedDRA codes; the subscriber edition has the complete table.
 const SUB = stats.edition === "subscriber" || (!stats.edition && (stats.by_vocabulary["FAERS MedDRA PT"] || 0) > 0);
 const TM = "MedDRA\u00ae trademark is registered by ICH.";
-const DOI_DOC = ids ? `https://doi.org/${ids.document.doi}` : "(DOI assigned at release)";
-const DOI_DATA = ids ? `https://doi.org/${ids.dataset.doi}` : "(DOI assigned at release)";
+const DOI_SUB = ids && ids.subscriber ? `https://doi.org/${ids.subscriber.doi}` : "a separate restricted record";
+let DOI_DOC = ids ? `https://doi.org/${ids.document.doi}` : "(DOI assigned at release)";
+let DOI_DATA = ids ? `https://doi.org/${ids.dataset.doi}` : "(DOI assigned at release)";
+if (SUB && ids && ids.subscriber) DOI_DATA = DOI_DOC = `https://doi.org/${ids.subscriber.doi}`;
 const authors = JSON.parse(fs.readFileSync(path.join(ROOT, "AUTHORS.json"), "utf8")).authors;
 const limits = fs.readFileSync(path.join(ROOT, "docs", "LIMITATIONS.md"), "utf8")
   .split("\n").filter(l => /^\d+\. \*\*/.test(l))
@@ -119,7 +121,7 @@ if (SUB) body.push(P(`irAE-Map links ${stats.n_categories} immune-related advers
 else body.push(P(`irAE-Map links ${stats.n_categories} immune-related adverse event (irAE) categories to the terms and codes that describe them in the National Cancer Institute's Common Terminology Criteria for Adverse Events (CTCAE) version 6.0 and the US diagnosis code set ICD-10-CM (fiscal year 2027). The public edition of version ${stats.version} contains ${fmt(stats.n_mappings)} mappings: ${fmt(stats.by_vocabulary[V.CT] || 0)} to CTCAE terms and ${fmt(stats.by_vocabulary[V.ICD] || 0)} to ICD-10-CM code families covering ${fmt(stats.n_icd_billable_codes)} billable codes. Each mapping has a role, a specificity rating, the author's confidence and a clinical rationale; Section 3.3 describes how the author decided them.`));
 body.push(P(SUB
   ? `MedDRA licensing. CTCAE v6.0 terms and FAERS reaction terms are MedDRA terms; MedDRA is maintained by ICH and licensed through the MedDRA MSSO. This subscriber edition contains MedDRA reaction terms and the CTCAE MedDRA LLT codes and is shared only with current MedDRA subscribers, confirmed through the MSSO Self-Service application (MSSO guidance, ticket 208801, 12 December 2026). Do not redistribute it. ${TM}`
-  : `MedDRA licensing. CTCAE v6.0 terms are MedDRA terms; MedDRA is maintained by ICH and licensed through the MedDRA MSSO. Following the MSSO's guidance (ticket 208801, 12 December 2026), this public edition contains CTCAE v6.0 term names without MedDRA codes or hierarchy. The mappings to MedDRA reaction terms in the FDA Adverse Event Reporting System (FAERS) are shared only with current MedDRA subscribers, through a separate restricted record. Version 1.0.1 changes no mapping decision from 1.0.0. ${TM}`));
+  : `MedDRA licensing. CTCAE v6.0 terms are MedDRA terms; MedDRA is maintained by ICH and licensed through the MedDRA MSSO. Following the MSSO's guidance (ticket 208801, 12 December 2026), this public edition contains CTCAE v6.0 term names without MedDRA codes or hierarchy. The mappings to MedDRA reaction terms in the FDA Adverse Event Reporting System (FAERS) are shared only with current MedDRA subscribers, through a restricted record (${DOI_SUB}). Version 1.0.1 changes no mapping decision from 1.0.0. ${TM}`));
 body.push(P(`CTCAE v6.0, released by NCI in 2026, added terms in part to better describe adverse events of immunotherapy. Of the ${stats.n_ctcae_terms} CTCAE terms in irAE-Map, ${stats.n_ctcae_terms_new_in_v6} are new in v6.0. ICD-10-CM gained a dedicated drug-cause code for immune checkpoint inhibitors, T45.AX5-, effective 1 October 2024. Health systems, registries and drug-safety analysts need a public, documented link between these vocabularies; irAE-Map provides one.`));
 
 body.push(H("2. Sources", HeadingLevel.HEADING_1));
