@@ -55,7 +55,7 @@ The CTCAE v6.0 spreadsheet is not stored in this repository because it carries M
 
 | Source | Vintage | Terms | Accessed |
 |---|---|---|---|
-| NCI CTCAE v6.0 spreadsheet, https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events | v6.0 (2026), MedDRA 28.0, errata 2026-01-20 | Freely distributed by NCI; terms are MedDRA terms (see LIMITATIONS 9) | 2026-10-13 |
+| NCI CTCAE v6.0 spreadsheet, https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events | v6.0 (published 2025-07-22), MedDRA 28.0, errata 2026-01-20 | Freely distributed by NCI; terms are MedDRA terms (see LIMITATIONS 9) | 2026-10-13 |
 | CDC/NCHS ICD-10-CM, https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/ | FY2027, effective 2026-10-01 | US government work, public domain | 2026-10-13 |
 | openFDA drug adverse event API (FAERS), https://open.fda.gov/apis/drug/event/ (subscriber edition only) | data last updated 2026-07-30 | CC0 (https://open.fda.gov/license/); reaction terms are MedDRA terms | 2026-10-13 |
 

@@ -77,7 +77,7 @@ Plain definitions of the terms you will see in this project. Copy this file into
 **Code family.** A diagnosis code plus its more detailed child codes, which usually differ only by body site, side, or visit type. You decide once per family; the published file lists every child code.
 **Companion code.** A second diagnosis code that says a drug caused the condition. For immunotherapy, T45.AX5- (since October 1, 2024) or T45.1X5- (before).
 **Crosswalk.** A table that links the same idea across different coding systems, like a translation dictionary.
-**CTCAE (Common Terminology Criteria for Adverse Events).** The National Cancer Institute's list of side-effect names and how to grade their severity from 1 (mild) to 5 (death). Version 6.0 was released in 2026.
+**CTCAE (Common Terminology Criteria for Adverse Events).** The National Cancer Institute's list of side-effect names and how to grade their severity from 1 (mild) to 5 (death). Version 6.0 was published on July 22, 2025.
 **FAERS (FDA Adverse Event Reporting System).** The FDA's database of side-effect reports sent in by doctors, patients and drug companies. openFDA is the free public website for searching it.
 **ICD-10-CM.** The US list of diagnosis codes used in medical records and billing. It is updated every October 1; the current edition is called FY2027.
 **Immune checkpoint inhibitor (ICI).** A type of immunotherapy drug (for example pembrolizumab or nivolumab) that releases the brakes on the immune system so it attacks cancer.

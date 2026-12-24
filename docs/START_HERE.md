@@ -18,7 +18,7 @@ The same side effect is described three different ways depending on who writes i
 
 Nobody has published a checked, public table that connects all three. So every hospital, researcher, and drug-safety team builds its own, in private, and their numbers do not agree.
 
-In 2026 the National Cancer Institute released CTCAE version 6.0, which added terms partly to describe immunotherapy side effects better (Hepatitis, Thyroiditis, Diabetes mellitus, Encephalitis, Tubulointerstitial nephritis, and others are new). That makes now the right time for a public crosswalk.
+In July 2025 the National Cancer Institute published CTCAE version 6.0, which added terms partly to describe immunotherapy side effects better (Hepatitis, Thyroiditis, Diabetes mellitus, Encephalitis, Tubulointerstitial nephritis, and others are new). That makes now the right time for a public crosswalk.
 
 Think of it like a translation dictionary between three languages that describe the same illnesses.
 
@@ -28,7 +28,7 @@ All sources are free and public. Nothing here needs special permission.
 
 | Source | In plain terms | What one row looks like | Link |
 |---|---|---|---|
-| CTCAE v6.0 (NCI, 2026) | The cancer field's official list of side-effect names and how to grade them 1 to 5 | One side effect: name, organ group, what grades 1 to 5 mean | https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events |
+| CTCAE v6.0 (NCI, 2025) | The cancer field's official list of side-effect names and how to grade them 1 to 5 | One side effect: name, organ group, what grades 1 to 5 mean | https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events |
 | ICD-10-CM FY2027 (CDC/NCHS) | The US list of diagnosis codes used in medical records and billing, in effect since October 1, 2026 | One code and its description | https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/ |
 | openFDA FAERS | The FDA's public database of reported drug side effects | One reaction term and how many reports mention it with these drugs | https://open.fda.gov/apis/drug/event/ |
 
