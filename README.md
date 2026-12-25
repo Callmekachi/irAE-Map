@@ -73,7 +73,7 @@ Read [docs/LIMITATIONS.md](docs/LIMITATIONS.md) before using or citing anything 
 
 ## How it was made
 
-Claude (Anthropic) wrote the code, the candidate search rules and the draft suggestions under the author's direction. The author, a physician, decided the mappings: in v1.0 by accepting the drafted suggestions as a group and setting individual rows where needed (see `data/curation/DECISION_LOG.md`). Each released row records which (`decision_type`). Rows with no drafted suggestion are not released.
+Claude (Anthropic) wrote the code, the candidate search rules and the draft suggestions under the author's direction. The author, a physician, decided the mappings: in v1.0 by verifying the codes, reviewing the drafts and accepting the drafted suggestions as a group and setting individual rows where needed (see `data/curation/DECISION_LOG.md`). Each released row records which (`decision_type`). Rows with no drafted suggestion are not released.
 
 ## Citation
 
